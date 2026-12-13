@@ -1,0 +1,16 @@
+{
+  "id": "BalatroMCP",
+  "author": [
+    "Gdnaiteab",
+    "Balatro MCP contributors"
+  ],
+  "name": "Balatro MCP",
+  "description": "Authenticated local game-state bridge with native callbacks.",
+  "prefix": "bmcp",
+  "version": "0.6.2",
+  "main_file": "BalatroMCP.lua",
+  "priority": 100000,
+  "dependencies": [
+    "Steamodded"
+  ]
+}

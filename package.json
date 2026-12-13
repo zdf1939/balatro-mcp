@@ -1,0 +1,12 @@
+{
+  "name": "balatro-mcp",
+  "version": "0.6.2",
+  "private": true,
+  "scripts": {
+    "test": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test.ps1",
+    "install:local": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-local.ps1",
+    "start": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-local.ps1",
+    "status": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/status.ps1",
+    "stop": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/stop-local.ps1"
+  }
+}

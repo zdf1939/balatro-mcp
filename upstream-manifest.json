@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/Gdnaiteab/Balatro-MCP",
+  "commit": "30f67262feadb158cdcfe57e9254c88a6afdbfd8",
+  "license": "MIT",
+  "derived_files": [
+    "mods/BalatroMCP/balatro_mcp/state.lua",
+    "mods/BalatroMCP/balatro_mcp/http_server.lua",
+    "mods/BalatroMCP/balatro_mcp/json.lua"
+  ]
+}
